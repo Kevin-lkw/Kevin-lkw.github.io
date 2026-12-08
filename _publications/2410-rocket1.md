@@ -1,5 +1,5 @@
 ---
-title: "Optimizing latent goal by learning from trajectory preference"
+title: "ROCKET-1: Mastering Open-World Interaction with Visual-Temporal Context Prompting"
 image: /images/papers/rocket1.png
 venue: CVPR 2025
 authors: "Shaofei Cai, Zihao Wang, Kewei Lian, Zhancun Mu, Xiaojian Ma, Anji Liu, Yitao Liang"
