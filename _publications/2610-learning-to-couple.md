@@ -1,7 +1,7 @@
 ---
 title: "Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models"
 image: /images/papers/learning-to-couple.png
-venue: arXiv preprint
+venue: ICLR 2027
 authors: "Zilei Shao, Ian Li, Heng Zhao, Kewei Lian, Guy Van den Broeck, Zhe Zeng, Anji Liu"
 links:
   - name: Paper

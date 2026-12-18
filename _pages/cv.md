@@ -37,14 +37,11 @@ Publications
 ======
 **Conference Papers**
 
-1. **Kewei Lian**, Shaofei Cai, Yitao Liang, Anji Liu. "LoopNav: Benchmarking Spatial Consistency in World Models." *NeurIPS 2026*.
-2. Guangyu Zhao\*, **Kewei Lian\***, Haoxuan Ru\*, et al. "Preference Goal Tuning: Post-Training as Latent Control for Frozen Policies." *ICML 2026*.
-3. Shaofei Cai, Zihao Wang, **Kewei Lian**, et al. "ROCKET-1: Master Open-World Interaction with Visual-Temporal Context Prompting." *CVPR 2025*.
-
-**arXiv Preprints**
-
-1. **Kewei Lian**, Jiayi Zhai, Anji Liu. "RefineKV: Query-Adaptive KV Cache Compression via Attention-Error Bounds." [arXiv:2611.28171](https://arxiv.org/abs/2611.28171), 2026.
-2. Zilei Shao, Ian Li, Heng Zhao, et al. "Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models." [arXiv:2610.25723](https://arxiv.org/abs/2610.25723), 2026.
+1. **Kewei Lian**, Jiayi Zhai, Anji Liu. "RefineKV: Query-Adaptive KV Cache Compression via Attention-Error Bounds." *ICLR 2027*. [arXiv:2611.28171](https://arxiv.org/abs/2611.28171).
+2. Zilei Shao, Ian Li, Heng Zhao, et al. "Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models." *ICLR 2027*. [arXiv:2610.25723](https://arxiv.org/abs/2610.25723).
+3. **Kewei Lian**, Shaofei Cai, Yitao Liang, Anji Liu. "LoopNav: Benchmarking Spatial Consistency in World Models." *NeurIPS 2026*.
+4. Guangyu Zhao\*, **Kewei Lian\***, Haoxuan Ru\*, et al. "Preference Goal Tuning: Post-Training as Latent Control for Frozen Policies." *ICML 2026*.
+5. Shaofei Cai, Zihao Wang, **Kewei Lian**, et al. "ROCKET-1: Master Open-World Interaction with Visual-Temporal Context Prompting." *CVPR 2025*.
 
 Selected Awards
 ======

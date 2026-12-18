@@ -1,7 +1,7 @@
 ---
 title: "RefineKV: Query-Adaptive KV Cache Compression via Attention-Error Bounds"
 image: /images/papers/refinekv.png
-venue: arXiv preprint
+venue: ICLR 2027
 authors: "Kewei Lian, Jiayi Zhai, Anji Liu"
 links:
   - name: Website
